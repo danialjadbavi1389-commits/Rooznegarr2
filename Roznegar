@@ -1,0 +1,3 @@
+flutter create --platforms=android --org com.rooznegar .
+flutter pub get
+flutter run
